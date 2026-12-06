@@ -1,0 +1,106 @@
+{
+ "profile": {
+  "id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+  "display_name": "Meenakshi S.",
+  "avatar_url": null,
+  "bio": null,
+  "account_type": "individual",
+  "email_verified": true,
+  "phone_verified": true,
+  "identity_verified": false,
+  "member_since": "2026-12-01T00:00:00+00:00",
+  "home_locality": null,
+  "business_name": null,
+  "business_verified": null
+ },
+ "owner_reputation": {
+  "user_id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+  "completed_rentals": 1,
+  "avg_rating": 5,
+  "review_count": 1
+ },
+ "renter_reputation": {
+  "user_id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+  "completed_rentals": 0,
+  "avg_rating": null,
+  "review_count": 0,
+  "on_time_return_rate": null
+ },
+ "reviews_as_owner": [
+  {
+   "id": "a4284ac6-710b-4b34-a2b9-b03346424395",
+   "rating": 5,
+   "criteria": {
+    "handover_experience": 5,
+    "owner_communication": 5
+   },
+   "review_text": null,
+   "review_type": "renter_to_owner",
+   "created_at": "2026-12-03T10:56:01.072901+00:00",
+   "reviewer_id": "ec2e29f0-7ade-479a-a559-c4449a33fd9d",
+   "reviewer_name": "Divya R."
+  }
+ ],
+ "reviews_as_renter": [],
+ "listings": [
+  {
+   "id": "10ccd587-bdcc-4be5-b9ce-733fe635ea73",
+   "name": "Kanchipuram silk saree, temple border",
+   "brand": null,
+   "model": null,
+   "category_slug": "clothing",
+   "category_name": "Clothing",
+   "rental_price_paise": 120000,
+   "rental_unit": "day",
+   "security_deposit_paise": 800000,
+   "condition": "like_new",
+   "locality_name": "Tambaram",
+   "distance_km": null,
+   "owner_id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+   "owner_name": "Meenakshi S.",
+   "owner_rating": 5,
+   "owner_review_count": 1,
+   "product_rating": null,
+   "product_review_count": 0,
+   "completed_rentals": 0,
+   "primary_image_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/10ccd587-bdcc-4be5-b9ce-733fe635ea73/seed-0.jpg",
+   "has_video": false,
+   "has_spin360": false,
+   "fulfilment_options": [
+    "renter_pickup",
+    "owner_delivery"
+   ],
+   "published_at": "2026-12-03T10:35:11.514+00:00",
+   "total_count": 2
+  },
+  {
+   "id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+   "name": "Hybrid city bicycle, 21 speed",
+   "brand": "Btwin",
+   "model": "Riverside 120",
+   "category_slug": "bicycles",
+   "category_name": "Bicycles",
+   "rental_price_paise": 25000,
+   "rental_unit": "day",
+   "security_deposit_paise": 250000,
+   "condition": "like_new",
+   "locality_name": "Tambaram",
+   "distance_km": null,
+   "owner_id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+   "owner_name": "Meenakshi S.",
+   "owner_rating": 5,
+   "owner_review_count": 1,
+   "product_rating": 4,
+   "product_review_count": 1,
+   "completed_rentals": 1,
+   "primary_image_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-0.jpg",
+   "has_video": false,
+   "has_spin360": false,
+   "fulfilment_options": [
+    "renter_pickup"
+   ],
+   "published_at": "2026-12-03T10:35:08.623+00:00",
+   "total_count": 2
+  }
+ ]
+}

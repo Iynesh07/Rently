@@ -1,0 +1,33 @@
+# Rently overrides for the official Supabase self-hosting stack (local development only).
+# Usage (from rently/): npm run db:up
+services:
+  # Connection pooler is not needed locally; Postgres is exposed directly instead.
+  supavisor:
+    profiles: ["pooler"]
+  functions:
+    profiles: ["functions"]
+
+  db:
+    ports:
+      - "15432:5432"
+
+  # Catches auth emails (sign-up confirmation, magic links). Web UI: http://localhost:9000
+  mail:
+    container_name: supabase-mail
+    image: inbucket/inbucket:3.0.3
+    restart: unless-stopped
+    ports:
+      - "9000:9000"
+
+  auth:
+    depends_on:
+      - mail
+    environment:
+      GOTRUE_SMTP_USER: ""
+      GOTRUE_SMTP_PASS: ""
+      # Email templates with a 6-digit {{ .Token }} so the Android app can verify codes in-app.
+      GOTRUE_MAILER_TEMPLATES_CONFIRMATION: http://host.docker.internal:3000/email-templates/confirmation.html
+      GOTRUE_MAILER_TEMPLATES_MAGIC_LINK: http://host.docker.internal:3000/email-templates/magic-link.html
+      GOTRUE_MAILER_TEMPLATES_RECOVERY: http://host.docker.internal:3000/email-templates/recovery.html
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

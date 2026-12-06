@@ -1,0 +1,46 @@
+{
+ "items": [
+  {
+   "id": "50b84a3a-206f-4a8d-af8a-a7681eaeda59",
+   "booking_status": "REFUNDED",
+   "start_at": "2027-07-16T04:30:00+00:00",
+   "end_at": "2027-07-18T04:30:00+00:00",
+   "total_amount_paise": 302500,
+   "owner_payout_paise": 45000,
+   "deposit_amount_paise": 250000,
+   "created_at": "2026-12-04T07:17:49.603601+00:00",
+   "product_id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+   "product_name": "Hybrid city bicycle, 21 speed",
+   "cover_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-0.jpg"
+  },
+  {
+   "id": "1e5bcea0-547c-4290-a001-399d6ccb0890",
+   "booking_status": "COMPLETED",
+   "start_at": "2026-12-04T10:30:00+00:00",
+   "end_at": "2026-12-05T10:30:00+00:00",
+   "total_amount_paise": 276250,
+   "owner_payout_paise": 22500,
+   "deposit_amount_paise": 250000,
+   "created_at": "2026-12-03T10:52:07.876187+00:00",
+   "product_id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+   "product_name": "Hybrid city bicycle, 21 speed",
+   "cover_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-0.jpg"
+  },
+  {
+   "id": "24ece68e-6c96-4582-9fe4-ab67e3080f07",
+   "booking_status": "COMPLETED",
+   "start_at": "2026-12-04T10:30:00+00:00",
+   "end_at": "2026-12-08T10:30:00+00:00",
+   "total_amount_paise": 462000,
+   "owner_payout_paise": 141000,
+   "deposit_amount_paise": 300000,
+   "created_at": "2026-12-03T11:04:32.953836+00:00",
+   "product_id": "6c1b478b-b0b7-4132-a5ad-189e8b924795",
+   "product_name": "Textile touring jacket with CE armour",
+   "cover_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0b406309-122e-4a29-814d-92f99a5fde20/6c1b478b-b0b7-4132-a5ad-189e8b924795/seed-0.jpg"
+  }
+ ],
+ "total": 3,
+ "page": 1,
+ "has_more": false
+}

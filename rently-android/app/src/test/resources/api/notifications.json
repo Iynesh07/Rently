@@ -1,0 +1,142 @@
+{
+ "items": [
+  {
+   "id": "e43dee14-fb63-4a4b-839b-b6888243939c",
+   "notification_type": "booking_refunded",
+   "title": "Booking cancelled and refund initiated",
+   "body": "Rental charges refunded: 100%. Deposit refunded in full.",
+   "link": "/bookings/50b84a3a-206f-4a8d-af8a-a7681eaeda59",
+   "read_at": null,
+   "created_at": "2026-12-04T07:17:50.382167+00:00"
+  },
+  {
+   "id": "40859e29-0c3d-4363-b97b-db56ff647b39",
+   "notification_type": "payment_confirmed",
+   "title": "Booking confirmed",
+   "body": "Sandbox payment recorded - no real money moved.",
+   "link": "/bookings/50b84a3a-206f-4a8d-af8a-a7681eaeda59",
+   "read_at": null,
+   "created_at": "2026-12-04T07:17:50.124821+00:00"
+  },
+  {
+   "id": "5bc920c7-8dc9-475a-a520-f8479cbb5dba",
+   "notification_type": "booking_accepted",
+   "title": "Your rental request was accepted",
+   "body": "Complete payment to confirm the booking.",
+   "link": "/bookings/50b84a3a-206f-4a8d-af8a-a7681eaeda59",
+   "read_at": null,
+   "created_at": "2026-12-04T07:17:49.875334+00:00"
+  },
+  {
+   "id": "e82559d1-5e31-488f-a6c6-de98884fd7f1",
+   "notification_type": "claim_resolved",
+   "title": "Damage claim resolved",
+   "body": "Deposit refund: Rs 2400. Deduction: Rs 600.",
+   "link": "/bookings/24ece68e-6c96-4582-9fe4-ab67e3080f07",
+   "read_at": null,
+   "created_at": "2026-12-03T11:06:05.940363+00:00"
+  },
+  {
+   "id": "5c32b73e-e7b0-43fd-9fc5-35189668452c",
+   "notification_type": "claim_raised",
+   "title": "The owner raised a damage claim",
+   "body": "Review the evidence and accept or contest it. Nothing is deducted without your agreement or a Rently decision.",
+   "link": "/bookings/24ece68e-6c96-4582-9fe4-ab67e3080f07",
+   "read_at": null,
+   "created_at": "2026-12-03T11:05:47.305915+00:00"
+  },
+  {
+   "id": "0240d0dc-2ea6-4e55-818f-442aa2df02b9",
+   "notification_type": "return_inspection",
+   "title": "Owner is inspecting the return",
+   "body": null,
+   "link": "/bookings/24ece68e-6c96-4582-9fe4-ab67e3080f07",
+   "read_at": null,
+   "created_at": "2026-12-03T11:05:41.304846+00:00"
+  },
+  {
+   "id": "78570852-dd2f-481c-a772-8d6cba2b61c2",
+   "notification_type": "rental_active",
+   "title": "Rental started",
+   "body": "Return by 8/12/2026, 4:00:00 pm.",
+   "link": "/bookings/24ece68e-6c96-4582-9fe4-ab67e3080f07",
+   "read_at": null,
+   "created_at": "2026-12-03T11:05:01.305711+00:00"
+  },
+  {
+   "id": "5c0aa664-26f4-433d-8b7f-10989ea12b40",
+   "notification_type": "payment_confirmed",
+   "title": "Booking confirmed",
+   "body": "Sandbox payment recorded - no real money moved.",
+   "link": "/bookings/24ece68e-6c96-4582-9fe4-ab67e3080f07",
+   "read_at": null,
+   "created_at": "2026-12-03T11:04:46.77509+00:00"
+  },
+  {
+   "id": "22b686ff-8e16-435e-ac6d-5ab298a4b101",
+   "notification_type": "booking_accepted",
+   "title": "Your rental request was accepted",
+   "body": "Complete payment to confirm the booking.",
+   "link": "/bookings/24ece68e-6c96-4582-9fe4-ab67e3080f07",
+   "read_at": null,
+   "created_at": "2026-12-03T11:04:39.418099+00:00"
+  },
+  {
+   "id": "cf95ae84-2937-4ebf-980c-113b279d8b29",
+   "notification_type": "review_received",
+   "title": "You received a new review",
+   "body": null,
+   "link": "/users/ec2e29f0-7ade-479a-a559-c4449a33fd9d",
+   "read_at": null,
+   "created_at": "2026-12-03T10:55:50.695554+00:00"
+  },
+  {
+   "id": "fb74dc9d-99df-4d81-8ab9-d506e1b50159",
+   "notification_type": "rental_completed",
+   "title": "Rental completed - deposit refund initiated",
+   "body": "Leave a review for the owner and the item.",
+   "link": "/bookings/1e5bcea0-547c-4290-a001-399d6ccb0890",
+   "read_at": null,
+   "created_at": "2026-12-03T10:55:43.262199+00:00"
+  },
+  {
+   "id": "5828551e-f34f-494d-b31d-41a8588e4bdd",
+   "notification_type": "return_inspection",
+   "title": "Owner is inspecting the return",
+   "body": null,
+   "link": "/bookings/1e5bcea0-547c-4290-a001-399d6ccb0890",
+   "read_at": null,
+   "created_at": "2026-12-03T10:55:38.990147+00:00"
+  },
+  {
+   "id": "5827184e-f73d-43e7-ae25-554574d152e0",
+   "notification_type": "rental_active",
+   "title": "Rental started",
+   "body": "Return by 5/12/2026, 4:00:00 pm.",
+   "link": "/bookings/1e5bcea0-547c-4290-a001-399d6ccb0890",
+   "read_at": null,
+   "created_at": "2026-12-03T10:54:15.739795+00:00"
+  },
+  {
+   "id": "4855d260-eeec-43cd-a62e-f2b7f9e3329c",
+   "notification_type": "payment_confirmed",
+   "title": "Booking confirmed",
+   "body": "Sandbox payment recorded - no real money moved.",
+   "link": "/bookings/1e5bcea0-547c-4290-a001-399d6ccb0890",
+   "read_at": null,
+   "created_at": "2026-12-03T10:52:47.507603+00:00"
+  },
+  {
+   "id": "c85fe80b-6e82-4c42-b1c4-99c3ed5b5ab6",
+   "notification_type": "booking_accepted",
+   "title": "Your rental request was accepted",
+   "body": "Complete payment to confirm the booking.",
+   "link": "/bookings/1e5bcea0-547c-4290-a001-399d6ccb0890",
+   "read_at": null,
+   "created_at": "2026-12-03T10:52:38.90695+00:00"
+  }
+ ],
+ "total": 15,
+ "page": 1,
+ "has_more": false
+}

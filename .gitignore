@@ -1,0 +1,4 @@
+# Upstream Supabase checkout used only as a reference; the needed docker files are vendored in rently/infra/supabase.
+/supabase-upstream/
+.DS_Store
+Thumbs.db

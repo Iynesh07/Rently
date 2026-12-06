@@ -1,0 +1,154 @@
+{
+ "booking": {
+  "id": "50b84a3a-206f-4a8d-af8a-a7681eaeda59",
+  "product_id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+  "status": "REFUNDED",
+  "start_at": "2027-07-16T04:30:00+00:00",
+  "end_at": "2027-07-18T04:30:00+00:00",
+  "rental_unit": "day",
+  "rental_units": 2,
+  "rental_amount_paise": 50000,
+  "deposit_amount_paise": 250000,
+  "service_fee_paise": 2500,
+  "delivery_fee_paise": 0,
+  "cleaning_fee_paise": 0,
+  "total_amount_paise": 302500,
+  "owner_payout_paise": null,
+  "fulfilment_method": "renter_pickup",
+  "renter_note": "API test",
+  "cancellation_reason": "API test cleanup",
+  "requires_manual_review": false,
+  "review_reasons": [],
+  "how_to_improve": [],
+  "lines": [
+   {
+    "key": "rental",
+    "label": "2 days x ₹250",
+    "amount_paise": 50000,
+    "refundable": false
+   },
+   {
+    "key": "service_fee",
+    "label": "Service fee (5%)",
+    "amount_paise": 2500,
+    "refundable": false
+   },
+   {
+    "key": "deposit",
+    "label": "Refundable security deposit",
+    "amount_paise": 250000,
+    "refundable": true
+   }
+  ]
+ },
+ "party": "renter",
+ "product": {
+  "id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+  "name": "Hybrid city bicycle, 21 speed",
+  "accessories": [
+   "Lock",
+   "Front light"
+  ],
+  "existing_damage": "None",
+  "cover_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-0.jpg"
+ },
+ "other_party": {
+  "id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+  "display_name": "Meenakshi S.",
+  "avatar_url": null,
+  "bio": null,
+  "account_type": "individual",
+  "email_verified": true,
+  "phone_verified": true,
+  "identity_verified": false,
+  "member_since": "2026-12-01T00:00:00+00:00",
+  "home_locality": null,
+  "business_name": null,
+  "business_verified": null
+ },
+ "other_reputation": {
+  "user_id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+  "completed_rentals": 1,
+  "avg_rating": 5,
+  "review_count": 1
+ },
+ "pickup": null,
+ "payments": [
+  {
+   "id": "3b2f9008-8471-4262-a960-925a0a2df3b6",
+   "payment_type": "rental",
+   "payment_status": "captured",
+   "amount_paise": 52500,
+   "is_sandbox": true,
+   "created_at": "2026-12-04T07:17:49.952797+00:00"
+  },
+  {
+   "id": "66c48bfd-24cb-4856-884d-aa1897c3e9eb",
+   "payment_type": "deposit",
+   "payment_status": "captured",
+   "amount_paise": 250000,
+   "is_sandbox": true,
+   "created_at": "2026-12-04T07:17:49.952797+00:00"
+  },
+  {
+   "id": "e132d706-cfc0-4ceb-be0b-16abb126d02c",
+   "payment_type": "refund",
+   "payment_status": "refunded",
+   "amount_paise": 52500,
+   "is_sandbox": true,
+   "created_at": "2026-12-04T07:17:50.301381+00:00"
+  },
+  {
+   "id": "534abc7e-dc03-4bec-a17c-de355629e94f",
+   "payment_type": "deposit_refund",
+   "payment_status": "refunded",
+   "amount_paise": 250000,
+   "is_sandbox": true,
+   "created_at": "2026-12-04T07:17:50.342801+00:00"
+  }
+ ],
+ "history": [
+  {
+   "from_status": null,
+   "to_status": "REQUESTED",
+   "note": null,
+   "created_at": "2026-12-04T07:17:49.603601+00:00"
+  },
+  {
+   "from_status": "REQUESTED",
+   "to_status": "OWNER_ACCEPTED",
+   "note": null,
+   "created_at": "2026-12-04T07:17:49.854855+00:00"
+  },
+  {
+   "from_status": "OWNER_ACCEPTED",
+   "to_status": "PAYMENT_PENDING",
+   "note": null,
+   "created_at": "2026-12-04T07:17:49.931524+00:00"
+  },
+  {
+   "from_status": "PAYMENT_PENDING",
+   "to_status": "CONFIRMED",
+   "note": "Sandbox payment (no real money)",
+   "created_at": "2026-12-04T07:17:50.114832+00:00"
+  },
+  {
+   "from_status": "CONFIRMED",
+   "to_status": "REFUND_PENDING",
+   "note": "Rental refund 100%",
+   "created_at": "2026-12-04T07:17:50.277803+00:00"
+  },
+  {
+   "from_status": "REFUND_PENDING",
+   "to_status": "REFUNDED",
+   "note": null,
+   "created_at": "2026-12-04T07:17:50.367929+00:00"
+  }
+ ],
+ "records": [],
+ "claims": [],
+ "actions": [],
+ "review_criteria": {},
+ "contact_sharing": false,
+ "payment_sandbox": true
+}

@@ -1,0 +1,1168 @@
+{
+ "api_version": 1,
+ "localities": [
+  {
+   "id": "15384900-defd-4bdf-af25-cb3872721e5a",
+   "name": "Tambaram",
+   "slug": "tambaram",
+   "city": "Chennai",
+   "pincodes": [
+    "600045",
+    "600047",
+    "600059",
+    "600063",
+    "600073"
+   ],
+   "radius_km": 6,
+   "is_enabled": true,
+   "lat": 12.9249,
+   "lng": 80.1
+  },
+  {
+   "id": "6914e461-125f-4c79-a614-a89e6585f5bd",
+   "name": "Medavakkam",
+   "slug": "medavakkam",
+   "city": "Chennai",
+   "pincodes": [
+    "600100"
+   ],
+   "radius_km": 4,
+   "is_enabled": false,
+   "lat": 12.9171,
+   "lng": 80.1923
+  },
+  {
+   "id": "ea8f3806-8c46-4485-b007-073ee42bd715",
+   "name": "Sholinganallur",
+   "slug": "sholinganallur",
+   "city": "Chennai",
+   "pincodes": [
+    "600119"
+   ],
+   "radius_km": 4,
+   "is_enabled": false,
+   "lat": 12.901,
+   "lng": 80.2279
+  },
+  {
+   "id": "30be8933-9c30-4cae-a587-ec2419d8d114",
+   "name": "Velachery",
+   "slug": "velachery",
+   "city": "Chennai",
+   "pincodes": [
+    "600042"
+   ],
+   "radius_km": 4,
+   "is_enabled": false,
+   "lat": 12.9815,
+   "lng": 80.218
+  }
+ ],
+ "categories": [
+  {
+   "id": "f31a30e7-80a9-4b7b-a16c-732124f78d2d",
+   "name": "Clothing",
+   "slug": "clothing",
+   "description": "Occasion wear, ethnic wear, jackets and accessories.",
+   "icon": "shirt",
+   "is_active": true,
+   "requires_admin_enablement": false,
+   "regulatory_notes": null,
+   "pricing_units": [
+    "day",
+    "week"
+   ],
+   "cleaning_supported": true,
+   "fields": [
+    {
+     "key": "product_type",
+     "label": "Garment type",
+     "type": "select",
+     "options": [
+      "Saree",
+      "Lehenga",
+      "Sherwani",
+      "Suit",
+      "Blazer",
+      "Dress",
+      "Kurta",
+      "Jacket",
+      "Other"
+     ],
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "brand",
+     "label": "Brand",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics",
+     "question": "What brand is printed on the label?"
+    },
+    {
+     "key": "label_size",
+     "label": "Labelled size",
+     "type": "text",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit",
+     "question": "What size is printed on the garment label?"
+    },
+    {
+     "key": "chest_cm",
+     "label": "Chest",
+     "type": "number",
+     "unit": "cm",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit",
+     "question": "Measure the chest flat, armpit to armpit, and double it."
+    },
+    {
+     "key": "waist_cm",
+     "label": "Waist",
+     "type": "number",
+     "unit": "cm",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit"
+    },
+    {
+     "key": "length_cm",
+     "label": "Length",
+     "type": "number",
+     "unit": "cm",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit"
+    },
+    {
+     "key": "fit",
+     "label": "Fit",
+     "type": "select",
+     "options": [
+      "Slim",
+      "Regular",
+      "Relaxed",
+      "Oversized"
+     ],
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit"
+    },
+    {
+     "key": "material",
+     "label": "Material",
+     "type": "text",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Details",
+     "question": "What material does the care label list?"
+    },
+    {
+     "key": "colour",
+     "label": "Colour",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Details"
+    },
+    {
+     "key": "stains_or_tears",
+     "label": "Existing stains or tears",
+     "type": "textarea",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition",
+     "question": "Describe any stains, tears, loose threads or missing embellishments."
+    },
+    {
+     "key": "cleaning_status",
+     "label": "Cleaning status",
+     "type": "select",
+     "options": [
+      "Dry-cleaned after last use",
+      "Washed after last use",
+      "Not cleaned yet"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "included_accessories",
+     "label": "Included accessories",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Details"
+    }
+   ]
+  },
+  {
+   "id": "b1fc8174-919e-4686-a098-353ad356364c",
+   "name": "Motorcycle riding gear",
+   "slug": "motorcycle_riding_gear",
+   "description": "Jackets, helmets, gloves, boots and armour.",
+   "icon": "shield",
+   "is_active": true,
+   "requires_admin_enablement": false,
+   "regulatory_notes": "Protective gear is rented as-is. Rently does not certify safety; owners must disclose accident history.",
+   "pricing_units": [
+    "day",
+    "week"
+   ],
+   "cleaning_supported": true,
+   "fields": [
+    {
+     "key": "product_type",
+     "label": "Gear type",
+     "type": "select",
+     "options": [
+      "Riding jacket",
+      "Riding pants",
+      "Helmet",
+      "Gloves",
+      "Boots",
+      "Back protector",
+      "Other"
+     ],
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "brand",
+     "label": "Brand",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics",
+     "question": "Which brand made this gear? Check the label or logo."
+    },
+    {
+     "key": "model",
+     "label": "Model",
+     "type": "text",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Basics",
+     "question": "What is the model name on the label or receipt?"
+    },
+    {
+     "key": "colour",
+     "label": "Colour",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "label_size",
+     "label": "Labelled size",
+     "type": "text",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit",
+     "question": "What size is printed on the label?"
+    },
+    {
+     "key": "chest_measurement_cm",
+     "label": "Chest measurement",
+     "type": "number",
+     "unit": "cm",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit",
+     "question": "Chest measurement in cm (laid flat, armpit to armpit, doubled)."
+    },
+    {
+     "key": "shoulder_measurement_cm",
+     "label": "Shoulder measurement",
+     "type": "number",
+     "unit": "cm",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit"
+    },
+    {
+     "key": "sleeve_length_cm",
+     "label": "Sleeve length",
+     "type": "number",
+     "unit": "cm",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit"
+    },
+    {
+     "key": "jacket_length_cm",
+     "label": "Length",
+     "type": "number",
+     "unit": "cm",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit"
+    },
+    {
+     "key": "armour_included",
+     "label": "Armour included",
+     "type": "boolean",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Protection",
+     "question": "Is removable or built-in armour included?"
+    },
+    {
+     "key": "armour_locations",
+     "label": "Armour locations",
+     "type": "multiselect",
+     "options": [
+      "Shoulders",
+      "Elbows",
+      "Back",
+      "Chest",
+      "Hips",
+      "Knees"
+     ],
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Protection"
+    },
+    {
+     "key": "armour_condition",
+     "label": "Armour condition",
+     "type": "select",
+     "options": [
+      "Like new",
+      "Good",
+      "Worn",
+      "Damaged"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Protection",
+     "question": "What condition is the armour in?"
+    },
+    {
+     "key": "protective_certifications",
+     "label": "Documented certifications",
+     "type": "text",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Protection",
+     "question": "Any certification printed on the label (e.g. EN 17092, CE level)? Leave blank if unsure."
+    },
+    {
+     "key": "accident_history",
+     "label": "Accident history",
+     "type": "textarea",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition",
+     "question": "Has this gear been through a crash or impact? Describe, or write None."
+    },
+    {
+     "key": "zipper_condition",
+     "label": "Zipper condition",
+     "type": "select",
+     "options": [
+      "Fully working",
+      "Stiff",
+      "Partly broken"
+     ],
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "existing_tears",
+     "label": "Existing tears or abrasion",
+     "type": "textarea",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "cleaning_history",
+     "label": "Cleaning history",
+     "type": "text",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    }
+   ]
+  },
+  {
+   "id": "2c87fd28-19c9-4508-93bb-e41f88d439e2",
+   "name": "Bicycles",
+   "slug": "bicycles",
+   "description": "City, road, mountain and kids bikes.",
+   "icon": "bike",
+   "is_active": true,
+   "requires_admin_enablement": false,
+   "regulatory_notes": null,
+   "pricing_units": [
+    "hour",
+    "day",
+    "week"
+   ],
+   "cleaning_supported": false,
+   "fields": [
+    {
+     "key": "brand",
+     "label": "Brand",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "model",
+     "label": "Model",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "frame_size",
+     "label": "Frame size",
+     "type": "text",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit",
+     "question": "What frame size is printed on the frame (e.g. M, 17 in, 54 cm)?"
+    },
+    {
+     "key": "wheel_size",
+     "label": "Wheel size",
+     "type": "select",
+     "options": [
+      "16 in",
+      "20 in",
+      "24 in",
+      "26 in",
+      "27.5 in",
+      "29 in",
+      "700c"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Fit"
+    },
+    {
+     "key": "gear_system",
+     "label": "Gear system",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Components"
+    },
+    {
+     "key": "brake_type",
+     "label": "Brake type",
+     "type": "select",
+     "options": [
+      "Rim",
+      "Mechanical disc",
+      "Hydraulic disc",
+      "Coaster"
+     ],
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Components"
+    },
+    {
+     "key": "tyre_condition",
+     "label": "Tyre condition",
+     "type": "select",
+     "options": [
+      "New",
+      "Good",
+      "Worn"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "existing_damage",
+     "label": "Existing damage",
+     "type": "textarea",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "accessories",
+     "label": "Accessories",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Components",
+     "question": "Lock, lights, helmet or bottle cage included?"
+    }
+   ]
+  },
+  {
+   "id": "b8737bc2-d29a-4ec1-b09e-31a679eaef80",
+   "name": "Cameras",
+   "slug": "cameras",
+   "description": "Bodies, lenses, action cams and accessories.",
+   "icon": "camera",
+   "is_active": true,
+   "requires_admin_enablement": false,
+   "regulatory_notes": null,
+   "pricing_units": [
+    "day",
+    "week"
+   ],
+   "cleaning_supported": false,
+   "fields": [
+    {
+     "key": "brand",
+     "label": "Brand",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "model",
+     "label": "Model",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics",
+     "question": "Which exact model is it? Check the body or menu."
+    },
+    {
+     "key": "lens",
+     "label": "Lens",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Kit"
+    },
+    {
+     "key": "sensor",
+     "label": "Sensor details",
+     "type": "text",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Specs"
+    },
+    {
+     "key": "accessories",
+     "label": "Accessories",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Kit"
+    },
+    {
+     "key": "battery_condition",
+     "label": "Battery condition",
+     "type": "select",
+     "options": [
+      "Excellent",
+      "Good",
+      "Fair",
+      "Weak"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "working_condition",
+     "label": "Working condition",
+     "type": "select",
+     "options": [
+      "Fully working",
+      "Minor issues"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "shutter_count",
+     "label": "Shutter count",
+     "type": "number",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Specs",
+     "question": "Shutter count if you know it (leave blank otherwise)."
+    },
+    {
+     "key": "existing_damage",
+     "label": "Existing damage",
+     "type": "textarea",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    }
+   ]
+  },
+  {
+   "id": "0b0e47cb-4dc5-4ed9-b28e-409a69388844",
+   "name": "Laptops",
+   "slug": "laptops",
+   "description": "Laptops for work, study and events.",
+   "icon": "laptop",
+   "is_active": true,
+   "requires_admin_enablement": false,
+   "regulatory_notes": null,
+   "pricing_units": [
+    "day",
+    "week",
+    "month"
+   ],
+   "cleaning_supported": false,
+   "fields": [
+    {
+     "key": "brand",
+     "label": "Brand",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "model",
+     "label": "Model",
+     "type": "text",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Basics",
+     "question": "What model is on the sticker underneath or in system settings?"
+    },
+    {
+     "key": "processor",
+     "label": "Processor",
+     "type": "text",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Specs"
+    },
+    {
+     "key": "ram_gb",
+     "label": "RAM",
+     "type": "number",
+     "unit": "GB",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Specs"
+    },
+    {
+     "key": "storage_gb",
+     "label": "Storage",
+     "type": "number",
+     "unit": "GB",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Specs"
+    },
+    {
+     "key": "operating_system",
+     "label": "Operating system",
+     "type": "text",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Specs"
+    },
+    {
+     "key": "battery_condition",
+     "label": "Battery condition",
+     "type": "select",
+     "options": [
+      "Excellent",
+      "Good",
+      "Fair",
+      "Needs charger always"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "charger_included",
+     "label": "Charger included",
+     "type": "boolean",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Kit"
+    },
+    {
+     "key": "screen_condition",
+     "label": "Screen condition",
+     "type": "select",
+     "options": [
+      "Flawless",
+      "Minor scratches",
+      "Visible marks",
+      "Dead pixels"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "existing_damage",
+     "label": "Existing damage",
+     "type": "textarea",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    }
+   ]
+  },
+  {
+   "id": "fb48eae5-0d72-47b8-b590-cfcbe7d0e3f7",
+   "name": "Books",
+   "slug": "books",
+   "description": "Textbooks, exam prep and reading.",
+   "icon": "book-open",
+   "is_active": true,
+   "requires_admin_enablement": false,
+   "regulatory_notes": null,
+   "pricing_units": [
+    "week",
+    "month"
+   ],
+   "cleaning_supported": false,
+   "fields": [
+    {
+     "key": "title",
+     "label": "Title",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Book"
+    },
+    {
+     "key": "author",
+     "label": "Author",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Book"
+    },
+    {
+     "key": "edition",
+     "label": "Edition",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Book"
+    },
+    {
+     "key": "publisher",
+     "label": "Publisher",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Book"
+    },
+    {
+     "key": "language",
+     "label": "Language",
+     "type": "select",
+     "options": [
+      "English",
+      "Tamil",
+      "Hindi",
+      "Other"
+     ],
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Book"
+    },
+    {
+     "key": "isbn",
+     "label": "ISBN",
+     "type": "text",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Book",
+     "question": "ISBN from the back cover or copyright page."
+    },
+    {
+     "key": "writing_or_highlighting",
+     "label": "Writing or highlighting",
+     "type": "select",
+     "options": [
+      "None",
+      "Light",
+      "Heavy"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "missing_pages",
+     "label": "Missing pages",
+     "type": "boolean",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    }
+   ]
+  },
+  {
+   "id": "4af15d26-b1f8-4c8c-b01b-9f334c15f2b0",
+   "name": "Tools",
+   "slug": "tools",
+   "description": "Power tools, ladders, garden and DIY equipment.",
+   "icon": "wrench",
+   "is_active": true,
+   "requires_admin_enablement": false,
+   "regulatory_notes": "Renters are responsible for safe operation. Owners must disclose any safety defects.",
+   "pricing_units": [
+    "hour",
+    "day",
+    "week"
+   ],
+   "cleaning_supported": false,
+   "fields": [
+    {
+     "key": "tool_category",
+     "label": "Tool category",
+     "type": "select",
+     "options": [
+      "Drill",
+      "Saw",
+      "Sander",
+      "Ladder",
+      "Pressure washer",
+      "Garden",
+      "Hand tools",
+      "Other"
+     ],
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "brand",
+     "label": "Brand",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "model",
+     "label": "Model",
+     "type": "text",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Basics"
+    },
+    {
+     "key": "power_source",
+     "label": "Power source",
+     "type": "select",
+     "options": [
+      "Corded electric",
+      "Battery",
+      "Petrol",
+      "Manual"
+     ],
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Specs"
+    },
+    {
+     "key": "accessories",
+     "label": "Accessories",
+     "type": "text",
+     "required": false,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Kit"
+    },
+    {
+     "key": "working_condition",
+     "label": "Working condition",
+     "type": "select",
+     "options": [
+      "Fully working",
+      "Minor issues"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "maintenance_date",
+     "label": "Last maintenance",
+     "type": "date",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "safety_condition",
+     "label": "Safety condition",
+     "type": "textarea",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition",
+     "question": "Are guards, cables, switches and plugs intact? Describe any safety concerns."
+    }
+   ]
+  },
+  {
+   "id": "50f7fb4d-99d1-4e9c-b37e-e6d7632a56ab",
+   "name": "Motorcycles",
+   "slug": "motorcycles",
+   "description": "Two-wheelers. Disabled until licensing, insurance and safety rules are configured.",
+   "icon": "bike",
+   "is_active": false,
+   "requires_admin_enablement": true,
+   "regulatory_notes": "Requires admin review of applicable Motor Vehicles Act permits, commercial rental licensing, insurance and renter licence checks before enabling.",
+   "pricing_units": [
+    "day",
+    "week"
+   ],
+   "cleaning_supported": false,
+   "fields": [
+    {
+     "key": "model",
+     "label": "Model",
+     "type": "text",
+     "required": true,
+     "ai": "visual",
+     "visibility": "public",
+     "group": "Vehicle"
+    },
+    {
+     "key": "manufacturing_year",
+     "label": "Manufacturing year",
+     "type": "number",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Vehicle"
+    },
+    {
+     "key": "registration_number",
+     "label": "Registration number",
+     "type": "text",
+     "required": true,
+     "ai": "never",
+     "visibility": "private",
+     "group": "Documents"
+    },
+    {
+     "key": "insurance_valid_until",
+     "label": "Insurance valid until",
+     "type": "date",
+     "required": true,
+     "ai": "never",
+     "visibility": "private",
+     "group": "Documents"
+    },
+    {
+     "key": "permit_details",
+     "label": "Fitness / permit information",
+     "type": "textarea",
+     "required": true,
+     "ai": "never",
+     "visibility": "private",
+     "group": "Documents"
+    },
+    {
+     "key": "last_service_date",
+     "label": "Last service date",
+     "type": "date",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Maintenance"
+    },
+    {
+     "key": "service_history",
+     "label": "Service history",
+     "type": "textarea",
+     "required": false,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Maintenance"
+    },
+    {
+     "key": "odometer_km",
+     "label": "Odometer reading",
+     "type": "number",
+     "unit": "km",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Maintenance"
+    },
+    {
+     "key": "tyre_condition",
+     "label": "Tyre condition",
+     "type": "select",
+     "options": [
+      "New",
+      "Good",
+      "Needs replacement"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "brake_condition",
+     "label": "Brake condition",
+     "type": "select",
+     "options": [
+      "Good",
+      "Needs service"
+     ],
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    },
+    {
+     "key": "existing_damage",
+     "label": "Existing damage",
+     "type": "textarea",
+     "required": true,
+     "ai": "never",
+     "visibility": "public",
+     "group": "Condition"
+    }
+   ]
+  }
+ ],
+ "fees": {
+  "commission_percent": 10,
+  "service_fee_percent": 5
+ },
+ "require_listing_review": true,
+ "launch_message": "Rently is currently available in selected Chennai neighbourhoods.",
+ "payment": {
+  "provider": "mock",
+  "sandbox": true
+ },
+ "ai": {
+  "provider": "mock",
+  "configured": false
+ },
+ "cancellation_policies": {
+  "flexible": "Full refund of rental charges up to 24 hours before start, 50% after that.",
+  "moderate": "Full refund up to 3 days before start, 50% up to 24 hours before, none after.",
+  "strict": "50% refund up to 7 days before start, none after."
+ },
+ "conditions": {
+  "new": "New",
+  "like_new": "Like new",
+  "good": "Good",
+  "fair": "Fair",
+  "worn": "Well used"
+ },
+ "video_templates": [
+  {
+   "id": "product_showcase",
+   "label": "Product showcase",
+   "description": "Intro, photos, key specs and rental price. 13 s."
+  },
+  {
+   "id": "condition_showcase",
+   "label": "Condition walk-through",
+   "description": "Every angle, disclosed defects and included accessories. 14 s."
+  },
+  {
+   "id": "clothing_showcase",
+   "label": "Clothing showcase",
+   "description": "Front, back, fabric, labelled size and measurements. 14 s."
+  },
+  {
+   "id": "electronics_showcase",
+   "label": "Electronics showcase",
+   "description": "Overview, specs, ports and accessories, working condition. 13 s."
+  }
+ ]
+}

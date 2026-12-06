@@ -1,0 +1,230 @@
+{
+ "product": {
+  "id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+  "owner_id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+  "business_id": null,
+  "category_id": "2c87fd28-19c9-4508-93bb-e41f88d439e2",
+  "name": "Hybrid city bicycle, 21 speed",
+  "description": "Comfortable hybrid for weekend rides around Tambaram lake or daily commutes. Comes with a lock and a front light. Helmet available on request.",
+  "brand": "Btwin",
+  "model": "Riverside 120",
+  "condition": "like_new",
+  "product_age_months": null,
+  "original_value_paise": null,
+  "estimated_value_paise": 1600000,
+  "rental_price_paise": 25000,
+  "rental_unit": "day",
+  "price_hour_paise": 6000,
+  "price_day_paise": 25000,
+  "price_week_paise": 120000,
+  "price_month_paise": null,
+  "min_duration_hours": 2,
+  "max_duration_hours": 1440,
+  "security_deposit_paise": 250000,
+  "late_fee_per_day_paise": 37500,
+  "cleaning_fee_paise": 0,
+  "cleaning_responsibility": "owner",
+  "fulfilment_options": [
+   "renter_pickup"
+  ],
+  "delivery_fee_paise": 0,
+  "cancellation_policy": "moderate",
+  "accessories": [
+   "Lock",
+   "Front light"
+  ],
+  "existing_damage": "None",
+  "status": "published",
+  "locality_id": "15384900-defd-4bdf-af25-cb3872721e5a",
+  "approx_location": "0101000020E610000048E17A14AE0754405C8FC2F528DC2940",
+  "ai_assisted": false,
+  "ai_fields_confirmed_at": "2026-12-03T10:35:08.623+00:00",
+  "wizard_step": 12,
+  "published_at": "2026-12-03T10:35:08.623+00:00",
+  "view_count": 3,
+  "search_vector": "'120':8B '21':4A 'a':22C,25C 'and':24C 'around':14C 'available':29C 'bicycle':3A 'btwin':6B 'city':2A 'comes':20C 'comfortable':9C 'commutes':19C 'daily':18C 'for':11C 'front':26C 'helmet':28C 'hybrid':1A,10C 'lake':16C 'light':27C 'lock':23C 'on':30C 'or':17C 'request':31C 'rides':13C 'riverside':7B 'speed':5A 'tambaram':15C 'weekend':12C 'with':21C",
+  "created_at": "2026-12-03T10:35:08.627173+00:00",
+  "updated_at": "2026-12-04T07:17:49.264651+00:00",
+  "moderation_note": null
+ },
+ "category": {
+  "id": "2c87fd28-19c9-4508-93bb-e41f88d439e2",
+  "name": "Bicycles",
+  "slug": "bicycles",
+  "regulatory_notes": null
+ },
+ "media": [
+  {
+   "id": "a134795e-b004-4e5a-bc4a-6eab70d2bfcb",
+   "media_type": "image",
+   "source_type": "original_photo",
+   "media_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-0.jpg",
+   "thumbnail_url": null,
+   "caption": null,
+   "display_order": 0
+  },
+  {
+   "id": "566b9624-6e1b-4da1-86a5-42cc9dbc1112",
+   "media_type": "image",
+   "source_type": "original_photo",
+   "media_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-1.jpg",
+   "thumbnail_url": null,
+   "caption": null,
+   "display_order": 1
+  },
+  {
+   "id": "901b46aa-9343-4006-9c87-be5427af9ae2",
+   "media_type": "image",
+   "source_type": "original_photo",
+   "media_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-2.jpg",
+   "thumbnail_url": null,
+   "caption": null,
+   "display_order": 2
+  }
+ ],
+ "attributes": [
+  {
+   "key": "brand",
+   "label": "Brand",
+   "value": "Btwin",
+   "type": "text",
+   "group": "Basics",
+   "source": "owner",
+   "verification": "owner_confirmed"
+  },
+  {
+   "key": "model",
+   "label": "Model",
+   "value": "Riverside 120",
+   "type": "text",
+   "group": "Basics",
+   "source": "owner",
+   "verification": "owner_confirmed"
+  },
+  {
+   "key": "frame_size",
+   "label": "Frame size",
+   "value": "M",
+   "type": "text",
+   "group": "Fit",
+   "source": "owner",
+   "verification": "owner_confirmed"
+  },
+  {
+   "key": "wheel_size",
+   "label": "Wheel size",
+   "value": "700c",
+   "type": "select",
+   "group": "Fit",
+   "source": "owner",
+   "verification": "owner_confirmed"
+  },
+  {
+   "key": "gear_system",
+   "label": "Gear system",
+   "value": "Shimano 3x7",
+   "type": "text",
+   "group": "Components",
+   "source": "owner",
+   "verification": "owner_confirmed"
+  },
+  {
+   "key": "brake_type",
+   "label": "Brake type",
+   "value": "Mechanical disc",
+   "type": "select",
+   "group": "Components",
+   "source": "owner",
+   "verification": "owner_confirmed"
+  },
+  {
+   "key": "tyre_condition",
+   "label": "Tyre condition",
+   "value": "Good",
+   "type": "select",
+   "group": "Condition",
+   "source": "owner",
+   "verification": "owner_confirmed"
+  },
+  {
+   "key": "existing_damage",
+   "label": "Existing damage",
+   "value": "None",
+   "type": "textarea",
+   "group": "Condition",
+   "source": "owner",
+   "verification": "owner_confirmed"
+  },
+  {
+   "key": "accessories",
+   "label": "Accessories",
+   "value": "Lock, front light",
+   "type": "text",
+   "group": "Components",
+   "source": "owner",
+   "verification": "owner_confirmed"
+  }
+ ],
+ "owner": {
+  "id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+  "display_name": "Meenakshi S.",
+  "avatar_url": null,
+  "bio": null,
+  "account_type": "individual",
+  "email_verified": true,
+  "phone_verified": true,
+  "identity_verified": false,
+  "member_since": "2026-12-01T00:00:00+00:00",
+  "home_locality": null,
+  "business_name": null,
+  "business_verified": null
+ },
+ "owner_reputation": {
+  "user_id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+  "completed_rentals": 1,
+  "avg_rating": 5,
+  "review_count": 1
+ },
+ "product_reputation": {
+  "product_id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+  "completed_rentals": 1,
+  "avg_rating": 4,
+  "review_count": 1
+ },
+ "locality": "Tambaram",
+ "distance_km": 2.2,
+ "documented_handovers": 4,
+ "busy": [],
+ "product_reviews": [
+  {
+   "id": "3218e7d7-d19b-42a2-afe3-0a62db1ed97a",
+   "rating": 4,
+   "criteria": {
+    "product_accuracy": 4,
+    "product_condition": 4
+   },
+   "review_text": "Bike was exactly as listed, gears shifted smoothly and the lock was handy at the lake.",
+   "review_type": "product",
+   "created_at": "2026-12-03T10:56:06.080624+00:00",
+   "reviewer_id": "ec2e29f0-7ade-479a-a559-c4449a33fd9d",
+   "reviewer_name": "Divya R."
+  }
+ ],
+ "owner_reviews": [
+  {
+   "id": "a4284ac6-710b-4b34-a2b9-b03346424395",
+   "rating": 5,
+   "criteria": {
+    "handover_experience": 5,
+    "owner_communication": 5
+   },
+   "review_text": null,
+   "review_type": "renter_to_owner",
+   "created_at": "2026-12-03T10:56:01.072901+00:00",
+   "reviewer_id": "ec2e29f0-7ade-479a-a559-c4449a33fd9d",
+   "reviewer_name": "Divya R."
+  }
+ ],
+ "cancellation_copy": "Full refund up to 3 days before start, 50% up to 24 hours before, none after.",
+ "is_owner": false
+}

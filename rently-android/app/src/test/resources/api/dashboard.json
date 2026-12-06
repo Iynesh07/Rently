@@ -1,0 +1,21 @@
+{
+ "owner": {
+  "pending_requests": 0,
+  "confirmed": 0,
+  "active": 0,
+  "completed": 1,
+  "gross_proceeds_paise": 22500,
+  "listings": {
+   "published": 2,
+   "pending_review": 0,
+   "draft": 0,
+   "paused": 0
+  }
+ },
+ "renter": {
+  "pending": 0,
+  "upcoming": 0,
+  "active": 0,
+  "past": 0
+ }
+}

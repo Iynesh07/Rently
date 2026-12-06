@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rently</string>
+    <string name="channel_bookings">Bookings and payments</string>
+    <string name="channel_bookings_desc">Requests, confirmations, handovers, returns and refunds</string>
+    <string name="channel_messages">Messages</string>
+    <string name="channel_messages_desc">New messages from owners and renters</string>
+    <string name="channel_general">Account and listings</string>
+    <string name="channel_general_desc">Verification, listing review and other account updates</string>
+</resources>

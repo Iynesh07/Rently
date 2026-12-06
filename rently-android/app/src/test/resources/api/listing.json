@@ -1,0 +1,303 @@
+{
+ "product": {
+  "id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+  "owner_id": "0938aefd-efac-4946-a651-15ecbc1627a5",
+  "business_id": null,
+  "category_id": "2c87fd28-19c9-4508-93bb-e41f88d439e2",
+  "name": "Hybrid city bicycle, 21 speed",
+  "description": "Comfortable hybrid for weekend rides around Tambaram lake or daily commutes. Comes with a lock and a front light. Helmet available on request.",
+  "brand": "Btwin",
+  "model": "Riverside 120",
+  "condition": "like_new",
+  "product_age_months": null,
+  "original_value_paise": null,
+  "estimated_value_paise": 1600000,
+  "rental_price_paise": 25000,
+  "rental_unit": "day",
+  "price_hour_paise": 6000,
+  "price_day_paise": 25000,
+  "price_week_paise": 120000,
+  "price_month_paise": null,
+  "min_duration_hours": 2,
+  "max_duration_hours": 1440,
+  "security_deposit_paise": 250000,
+  "late_fee_per_day_paise": 37500,
+  "cleaning_fee_paise": 0,
+  "cleaning_responsibility": "owner",
+  "fulfilment_options": [
+   "renter_pickup"
+  ],
+  "delivery_fee_paise": 0,
+  "cancellation_policy": "moderate",
+  "accessories": [
+   "Lock",
+   "Front light"
+  ],
+  "existing_damage": "None",
+  "status": "published",
+  "moderation_note": null,
+  "location_id": "3c8e0c34-202e-44a4-acd9-19ef0ae3c48b",
+  "locality_id": "15384900-defd-4bdf-af25-cb3872721e5a",
+  "approx_location": "0101000020E610000048E17A14AE0754405C8FC2F528DC2940",
+  "ai_assisted": false,
+  "ai_fields_confirmed_at": "2026-12-03T10:35:08.623+00:00",
+  "wizard_step": 12,
+  "published_at": "2026-12-03T10:35:08.623+00:00",
+  "view_count": 4,
+  "search_vector": "'120':8B '21':4A 'a':22C,25C 'and':24C 'around':14C 'available':29C 'bicycle':3A 'btwin':6B 'city':2A 'comes':20C 'comfortable':9C 'commutes':19C 'daily':18C 'for':11C 'front':26C 'helmet':28C 'hybrid':1A,10C 'lake':16C 'light':27C 'lock':23C 'on':30C 'or':17C 'request':31C 'rides':13C 'riverside':7B 'speed':5A 'tambaram':15C 'weekend':12C 'with':21C",
+  "created_at": "2026-12-03T10:35:08.627173+00:00",
+  "updated_at": "2026-12-04T07:20:34.091469+00:00"
+ },
+ "category": {
+  "id": "2c87fd28-19c9-4508-93bb-e41f88d439e2",
+  "name": "Bicycles",
+  "slug": "bicycles",
+  "pricing_units": [
+   "hour",
+   "day",
+   "week"
+  ],
+  "cleaning_supported": false
+ },
+ "fields": [
+  {
+   "key": "brand",
+   "label": "Brand",
+   "type": "text",
+   "required": true,
+   "ai": "visual",
+   "visibility": "public",
+   "group": "Basics"
+  },
+  {
+   "key": "model",
+   "label": "Model",
+   "type": "text",
+   "required": false,
+   "ai": "visual",
+   "visibility": "public",
+   "group": "Basics"
+  },
+  {
+   "key": "frame_size",
+   "label": "Frame size",
+   "type": "text",
+   "required": true,
+   "ai": "never",
+   "visibility": "public",
+   "group": "Fit",
+   "question": "What frame size is printed on the frame (e.g. M, 17 in, 54 cm)?"
+  },
+  {
+   "key": "wheel_size",
+   "label": "Wheel size",
+   "type": "select",
+   "options": [
+    "16 in",
+    "20 in",
+    "24 in",
+    "26 in",
+    "27.5 in",
+    "29 in",
+    "700c"
+   ],
+   "required": true,
+   "ai": "never",
+   "visibility": "public",
+   "group": "Fit"
+  },
+  {
+   "key": "gear_system",
+   "label": "Gear system",
+   "type": "text",
+   "required": false,
+   "ai": "visual",
+   "visibility": "public",
+   "group": "Components"
+  },
+  {
+   "key": "brake_type",
+   "label": "Brake type",
+   "type": "select",
+   "options": [
+    "Rim",
+    "Mechanical disc",
+    "Hydraulic disc",
+    "Coaster"
+   ],
+   "required": true,
+   "ai": "visual",
+   "visibility": "public",
+   "group": "Components"
+  },
+  {
+   "key": "tyre_condition",
+   "label": "Tyre condition",
+   "type": "select",
+   "options": [
+    "New",
+    "Good",
+    "Worn"
+   ],
+   "required": true,
+   "ai": "never",
+   "visibility": "public",
+   "group": "Condition"
+  },
+  {
+   "key": "existing_damage",
+   "label": "Existing damage",
+   "type": "textarea",
+   "required": true,
+   "ai": "never",
+   "visibility": "public",
+   "group": "Condition"
+  },
+  {
+   "key": "accessories",
+   "label": "Accessories",
+   "type": "text",
+   "required": false,
+   "ai": "visual",
+   "visibility": "public",
+   "group": "Components",
+   "question": "Lock, lights, helmet or bottle cage included?"
+  }
+ ],
+ "media": [
+  {
+   "id": "a134795e-b004-4e5a-bc4a-6eab70d2bfcb",
+   "product_id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+   "media_type": "image",
+   "source_type": "original_photo",
+   "storage_bucket": "product-media",
+   "storage_path": "0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-0.jpg",
+   "media_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-0.jpg",
+   "thumbnail_url": null,
+   "caption": null,
+   "display_order": 0,
+   "width": null,
+   "height": null,
+   "created_at": "2026-12-03T10:35:10.104839+00:00"
+  },
+  {
+   "id": "566b9624-6e1b-4da1-86a5-42cc9dbc1112",
+   "product_id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+   "media_type": "image",
+   "source_type": "original_photo",
+   "storage_bucket": "product-media",
+   "storage_path": "0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-1.jpg",
+   "media_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-1.jpg",
+   "thumbnail_url": null,
+   "caption": null,
+   "display_order": 1,
+   "width": null,
+   "height": null,
+   "created_at": "2026-12-03T10:35:11.124593+00:00"
+  },
+  {
+   "id": "901b46aa-9343-4006-9c87-be5427af9ae2",
+   "product_id": "0341aa1f-7eed-4e75-a808-547b95ade919",
+   "media_type": "image",
+   "source_type": "original_photo",
+   "storage_bucket": "product-media",
+   "storage_path": "0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-2.jpg",
+   "media_url": "http://127.0.0.1:8000/storage/v1/object/public/product-media/0938aefd-efac-4946-a651-15ecbc1627a5/0341aa1f-7eed-4e75-a808-547b95ade919/seed-2.jpg",
+   "thumbnail_url": null,
+   "caption": null,
+   "display_order": 2,
+   "width": null,
+   "height": null,
+   "created_at": "2026-12-03T10:35:11.502943+00:00"
+  }
+ ],
+ "attributes": [
+  {
+   "attribute_key": "brand",
+   "attribute_value": "Btwin",
+   "source": "owner",
+   "verification_status": "owner_confirmed",
+   "confidence": null,
+   "is_private": false
+  },
+  {
+   "attribute_key": "model",
+   "attribute_value": "Riverside 120",
+   "source": "owner",
+   "verification_status": "owner_confirmed",
+   "confidence": null,
+   "is_private": false
+  },
+  {
+   "attribute_key": "frame_size",
+   "attribute_value": "M",
+   "source": "owner",
+   "verification_status": "owner_confirmed",
+   "confidence": null,
+   "is_private": false
+  },
+  {
+   "attribute_key": "wheel_size",
+   "attribute_value": "700c",
+   "source": "owner",
+   "verification_status": "owner_confirmed",
+   "confidence": null,
+   "is_private": false
+  },
+  {
+   "attribute_key": "gear_system",
+   "attribute_value": "Shimano 3x7",
+   "source": "owner",
+   "verification_status": "owner_confirmed",
+   "confidence": null,
+   "is_private": false
+  },
+  {
+   "attribute_key": "brake_type",
+   "attribute_value": "Mechanical disc",
+   "source": "owner",
+   "verification_status": "owner_confirmed",
+   "confidence": null,
+   "is_private": false
+  },
+  {
+   "attribute_key": "tyre_condition",
+   "attribute_value": "Good",
+   "source": "owner",
+   "verification_status": "owner_confirmed",
+   "confidence": null,
+   "is_private": false
+  },
+  {
+   "attribute_key": "existing_damage",
+   "attribute_value": "None",
+   "source": "owner",
+   "verification_status": "owner_confirmed",
+   "confidence": null,
+   "is_private": false
+  },
+  {
+   "attribute_key": "accessories",
+   "attribute_value": "Lock, front light",
+   "source": "owner",
+   "verification_status": "owner_confirmed",
+   "confidence": null,
+   "is_private": false
+  }
+ ],
+ "issues": [],
+ "addresses": [
+  {
+   "id": "3c8e0c34-202e-44a4-acd9-19ef0ae3c48b",
+   "label": "Home",
+   "address_line": "7, Gandhi Nagar 2nd Street, East Tambaram",
+   "landmark": null,
+   "pincode": "600059",
+   "locality_id": "15384900-defd-4bdf-af25-cb3872721e5a",
+   "is_default": true
+  }
+ ],
+ "blocks": [],
+ "render_jobs": [],
+ "showcase_ready": true
+}

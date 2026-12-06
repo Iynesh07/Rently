@@ -1,0 +1,32 @@
+{
+ "id": "ec2e29f0-7ade-479a-a559-c4449a33fd9d",
+ "email": "divya@rently.local",
+ "full_name": "Divya Ramanathan",
+ "avatar_url": null,
+ "bio": null,
+ "role": "member",
+ "account_type": "individual",
+ "account_status": "active",
+ "email_verified": true,
+ "phone": "+919840000105",
+ "phone_verified": true,
+ "identity_status": "unverified",
+ "home_locality_id": null,
+ "created_at": "2026-12-03T10:35:04.983373+00:00",
+ "deletion_requested": false,
+ "unread_notifications": 15,
+ "owner_reputation": {
+  "user_id": "ec2e29f0-7ade-479a-a559-c4449a33fd9d",
+  "completed_rentals": 0,
+  "avg_rating": null,
+  "review_count": 0
+ },
+ "renter_reputation": {
+  "user_id": "ec2e29f0-7ade-479a-a559-c4449a33fd9d",
+  "completed_rentals": 2,
+  "avg_rating": 5,
+  "review_count": 1,
+  "on_time_return_rate": 1
+ },
+ "business": null
+}
